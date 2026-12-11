@@ -1,98 +1,99 @@
-# TERREIN — 5-Year Sports Venue Development & Pitch Blueprint (2026–2031)
+# TERREIN — Company Profile Website (2026–2031)
 
-A clean, minimalist, editorial-style Company Profile web frontend for a 5-year vision sports venue development and rental company specializing in next-generation Futsal and Football (Mini Soccer / Full Pitch) arenas.
+![Preview TERREIN Company Profile](assets/images/preview.jpg)
 
----
-
-## 🎨 Visual & Design Concept: The "Ink Reveal"
-
-- **Editorial Aesthetic:** High-contrast obsidian black (`#070808`), bone white (`#f5f4ee`), and deep pitch-emerald accents (`#00e575`, `#062817`).
-- **Typography:**
-  - Headings: **Syne** (bold, modern condensed editorial display)
-  - Body: **Plus Jakarta Sans** (clean, geometric sans-serif)
-  - Architectural Specs: **Space Mono** (coordinates, BIM parameters, and engineering metrics)
-- **Interactive Ink Reveal Mechanics:**
-  - **Hero Liquid Canvas Bleed:** Move your cursor or touch across the architectural blueprint to dynamically dissolve the monochrome mask and reveal the floodlit stadium photography beneath. Includes "Dissolve Mask" and "Reset Ink" interactive triggers.
-  - **Dynamic Coordinate & Lux Tracking:** Real-time HUD reading out geographic coordinates and light lux levels based on cursor trajectory.
-  - **Blueprint vs. Realized Pitch Lens Slider:** Interactive dual-layer comparison slider allowing visitors to drag and compare CAD architectural wireframes with full-color realized venue photography.
-  - **Liquid SVG Displacement Filter:** Custom SVG filter (`#ink-filter`) with `feTurbulence` and `feDisplacementMap` simulating organic ink seepage into heavy-grain paper.
-  - **Zero-Dependency Web Audio Synthesizer:** Subtle, elegant tactile click and whoosh audio feedback (optional toggle in navbar).
+> **Live Demo:** [https://compeny-profie.hfa.my.id](https://compeny-profie.hfa.my.id)
 
 ---
 
-## 📐 Page Structure & Architectural Sections
+## Deskripsi Singkat Project
 
-1. **Minimalist Navbar:**
-   - Brand wordmark: `TERREIN [Venues & Arenas · 2026–2031]`
-   - Clean anchor links (`Vision`, `Arenas`, `Roadmap`, `Rental Model`, `Collaborate`)
-   - Real-time `5-YR BLUEPRINT ACTIVE` status badge
-   - Tactile audio toggle + "Partner With Us" modal trigger
-   - Responsive mobile navigation drawer
+**TERREIN** adalah website *company profile* bergaya editorial minimalis untuk perusahaan pengembangan dan penyewaan arena olahraga (*Futsal*, *Mini Soccer*, dan *Full Football Pitch*) dengan visi pengembangan 5 tahun (**2026–2031**).
 
-2. **Hero Section (Ink Reveal Opening):**
-   - Headline: *"CRAFTING THE FUTURE OF THE PITCH — 2026 TO 2031."*
-   - Subheadline on the 5-year vision to build modern, community-driven venues
-   - Interactive ink-mask canvas revealing cinematic floodlit night pitch photography
-   - Specifications ticker: 50,000 m² footprint, FIFA Quality Pro turf, multiple pitch typologies, 2026–2031 horizon
+Website ini mengusung konsep visual **"Ink Reveal"** yang memadukan palet kontras tinggi (*obsidian black*, *bone white*, dan *pitch emerald*) dengan interaksi kanvas berbasis kursor, perbandingan *blueprint* arsitektur, lini masa pengembangan bertahap, serta simulasi perhitungan sewa dan kemitraan secara interaktif.
 
-3. **The 5-Year Vision (About Us):**
-   - Asymmetric 2-column editorial layout contrasting traditional failing pitches with TERREIN's engineering principles
-   - 3 Core Pillars: Biomechanically Validated Turf, Frictionless Digital Access & Match AI, and Third-Place Clubhouse Culture
-
-4. **Planned Arenas & Facilities (Interactive Showcase):**
-   - Interactive tab switcher and draggable before/after blueprint slider for:
-     - **Indoor Futsal Arena:** 40m × 20m FIFA-grade court, acoustic baffle ceiling (-65% reverberation), 600-lux glare-free LEDs
-     - **Mini Soccer & Full Pitch:** 7-a-side and regulation 11-a-side hybrid turf, 150mm/hr subterranean cellular drainage, 4K auto-tracking camera, 250-seat covered gallery
-     - **Clubhouse & Recovery:** 650 m² pavilion, twin 8°C cryo cold plunges, shower suites, specialty espresso bar, and EV charging bays
-
-5. **5-Year Development Roadmap (2026–2031):**
-   - Sleek minimalist timeline with interactive phase switching:
-     - **Phase 01 (2026–2027):** Land Acquisition, Feasibility & Masterplan (85% readiness)
-     - **Phase 02 (2028):** Groundbreaking & Flagship Arena Construction (24,000 m²)
-     - **Phase 03 (2029):** Commercial Launch, Smart Platform, and Inaugural Invitational Cup
-     - **Phase 04 (2030–2031):** Full 11-a-Side Regulation Pitch Expansion & Youth Academy
-   - Displays live CapEx allocation %, target footprint, and milestone checklists
-
-6. **Future Rental & Partnership Models:**
-   - 3-column clean editorial grid: Hourly Pitch Rental, Club & Academy Subscriptions, and Corporate Buyouts
-   - Interactive **Capacity & Retainer Modeling Calculator** (dynamically calculates weekly fees and annual guaranteed slots based on arena type, tier, and hours)
-
-7. **Strategic Collaboration & Investor Inquiry:**
-   - Dedicated tracks for Landowners, Capital Partners, Academies, and Sponsors
-   - Interactive FAQ accordion addressing IRR targets, monsoon drainage, landowner SPVs, and early pre-registration
-   - Slide-over confidential inquiry modal with stakeholder classification
-
-8. **Editorial Footer:**
-   - Architectural coordinates, copyright, sitemap navigation, quarterly dispatch subscription form, and apex return link
+### Fitur Utama
+- **Hero Ink Reveal Interaktif:** Kanvas interaktif berbasis HTML5 Canvas yang menyingkap foto lapangan secara organik saat kursor/sentuhan digerakkan, lengkap dengan tombol *Dissolve Mask*, *Reset Ink*, serta pembacaan HUD koordinat dan intensitas cahaya (*lux*) secara *real-time*.
+- **The 5-Year Vision (About Us):** Tata letak editorial asimetris yang menjelaskan visi pengembangan infrastruktur olahraga melalui 3 pilar utama (*Turf Elevation*, *Frictionless Tech*, dan *Third-Place Culture*).
+- **Planned Arenas & Facilities Showcase:** Tab interaktif (*Indoor Futsal*, *Mini Soccer & Pitch*, *Clubhouse & Recovery*) dilengkapi *slider* perbandingan *Draft Blueprint* vs. *Realized Specification* serta tabel parameter teknis.
+- **5-Year Development Roadmap (2026–2031):** Lini masa interaktif 4 fase pengembangan yang menampilkan progres kesiapan infrastruktur, target luas lahan, alokasi CapEx, dan daftar *deliverable*.
+- **Rental & Partnership Models + Kalkulator Estimasi:** Pilihan model layanan (*Hourly Pitch Rental*, *Club & Academy Subscriptions*, *Tournaments & Corporate Buyouts*) beserta kalkulator estimasi biaya mingguan dan alokasi jam tahunan.
+- **Strategic Collaboration, FAQ & Partner Modal:** Jalur kolaborasi untuk pemilik lahan, investor, akademi, dan sponsor, dilengkapi akordeon FAQ dan modal formulir pengajuan kerja sama.
+- **Tactile Web Audio & Responsive UI:** Efek suara halus berbasis Web Audio API (dapat diaktifkan/nonaktifkan di navbar) serta tampilan responsif untuk desktop dan mobile.
 
 ---
 
-## 🚀 Getting Started
+## Teknologi yang Digunakan
 
-Simply open `index.html` in any modern web browser, or serve it using any local web server:
-
-```bash
-# Using Python
-python -m http.server 8088
-
-# Using Node.js
-npx serve .
-```
-
-Then visit [http://localhost:8088](http://localhost:8088).
+| Kategori | Teknologi | Keterangan |
+| :--- | :--- | :--- |
+| **Markup** | HTML5 Semantik | Struktur halaman terstandar, aksesibel, dan siap diintegrasikan ke backend/framework |
+| **Styling** | CSS3 & Tailwind CSS (CDN) | Utility-first styling dipadukan dengan stylesheet kustom (`editorial.css`), efek *grain*, dan *custom cursor* |
+| **Scripting** | Vanilla JavaScript (ES6+) | Logika interaktif murni tanpa framework tambahan (`ink-reveal.js`) |
+| **Grafis & Animasi** | HTML5 Canvas 2D API & SVG Filters | Efek *liquid ink reveal*, mask dinamis, dan *Intersection Observer* untuk animasi *scroll reveal* |
+| **Audio** | Web Audio API | Sintesis audio *tactile* ringan tanpa file audio eksternal |
+| **Tipografi** | Google Fonts | `Syne` (Display Heading), `Plus Jakarta Sans` (Body), dan `Space Mono` (Spesifikasi Teknis) |
 
 ---
 
-## 🛠 File Structure
+## Struktur Folder
 
-```
-profile compeny/
-├── index.html                   # Semantic HTML5 page with Tailwind CSS & SVG filters
-├── README.md                    # Project documentation
+Struktur direktori project disusun secara rapi dan modular sesuai standar pengembangan web frontend:
+
+```text
+profile-compeny/
+├── index.html                  # Halaman utama (struktur semantik HTML5 & konfigurasi Tailwind)
+├── README.md                   # Dokumentasi project
 └── assets/
     ├── css/
-    │   └── editorial.css        # Custom editorial styling, ink masks, grid patterns & animations
-    └── js/
-        └── ink-reveal.js        # Canvas ink bleed engine, cursor follower, slider, calculator & audio FX
+    │   └── editorial.css       # Stylesheet kustom (variabel warna, grid blueprint, animasi, slider)
+    ├── js/
+    │   └── ink-reveal.js       # Engine interaktif (ink canvas, tab arena, roadmap, kalkulator, modal, audio)
+    └── images/
+        └── preview.jpg         # Tangkapan layar tampilan website untuk dokumentasi
 ```
 
+---
+
+## Langkah Menjalankan Project
+
+Project ini bersifat statis (*client-side frontend*) sehingga tidak memerlukan proses *build* atau instalasi *dependency* tambahan. Pastikan perangkat terhubung ke internet agar **Tailwind CSS CDN**, **Google Fonts**, dan gambar eksternal dapat dimuat dengan sempurna.
+
+### 1. Clone Repository
+```bash
+git clone https://github.com/hammampp36-dot/profile-compeny.git
+cd profile-compeny
+```
+
+### 2. Jalankan Project
+Pilih salah satu cara berikut untuk menjalankan website di komputer lokal:
+
+#### Opsi A — Menggunakan Python (Direkomendasikan)
+```bash
+python -m http.server 8088
+```
+Lalu buka browser dan akses:
+```text
+http://localhost:8088
+```
+
+#### Opsi B — Menggunakan Node.js
+```bash
+npx serve .
+```
+Lalu buka alamat URL lokal yang ditampilkan di terminal.
+
+#### Opsi C — Menggunakan VS Code Live Server
+1. Buka folder project di **Visual Studio Code**.
+2. Pasang ekstensi **Live Server**.
+3. Klik kanan pada file `index.html`, lalu pilih **Open with Live Server**.
+
+#### Opsi D — Buka Langsung di Browser
+Klik dua kali file `index.html` untuk membukanya langsung di browser modern (Chrome, Edge, Firefox, atau Safari).
+
+---
+
+## Catatan
+
+- Seluruh file kode sumber (`index.html`, `assets/css/editorial.css`, dan `assets/js/ink-reveal.js`) telah divalidasi bebas dari error sintaks maupun referensi DOM yang hilang.
+- Project dapat langsung di-deploy ke layanan hosting statis seperti **GitHub Pages**, **Vercel**, **Netlify**, atau **Cloudflare Pages**.
