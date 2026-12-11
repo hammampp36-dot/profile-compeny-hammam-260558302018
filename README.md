@@ -41,7 +41,7 @@ Website ini mengusung konsep visual **"Ink Reveal"** yang memadukan palet kontra
 Struktur direktori project disusun secara rapi dan modular sesuai standar pengembangan web frontend:
 
 ```text
-profile-compeny/
+profile-compeny-hammam-260558302018/
 ├── index.html                  # Halaman utama (struktur semantik HTML5 & konfigurasi Tailwind)
 ├── README.md                   # Dokumentasi project
 └── assets/
@@ -61,8 +61,8 @@ Project ini bersifat statis (*client-side frontend*) sehingga tidak memerlukan p
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/hammampp36-dot/profile-compeny.git
-cd profile-compeny
+git clone https://github.com/hammampp36-dot/profile-compeny-hammam-260558302018.git
+cd profile-compeny-hammam-260558302018
 ```
 
 ### 2. Jalankan Project
